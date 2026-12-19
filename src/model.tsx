@@ -33,7 +33,7 @@ export interface ConfigurationDto {
     colors: ColorsDto;
 }
 
-export interface LioDto {
+export interface DioDto {
     id: string,
     provider: string,
     station: string,
