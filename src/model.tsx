@@ -39,9 +39,16 @@ export interface DioDto {
     station: string,
     line: string,
     direction: string
-};
+}
+
+export interface LioDto {
+    id: string,
+    provider: string,
+    line: string,
+    verified: boolean
+}
 
 export interface UserDto {
     displayName: string,
     requiresReAuth: boolean
-};
+}
