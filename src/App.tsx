@@ -68,6 +68,8 @@ export const App = () => {
             } else {
                 errorMessage = JSON.stringify(e);
             }
+
+            console.error(e);
         }
 
         setError(prev => {

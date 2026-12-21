@@ -33,15 +33,22 @@ export interface ConfigurationDto {
     colors: ColorsDto;
 }
 
-export interface LioDto {
+export interface DioDto {
     id: string,
     provider: string,
     station: string,
     line: string,
     direction: string
-};
+}
+
+export interface LioDto {
+    id: string,
+    provider: string,
+    line: string,
+    verified: boolean
+}
 
 export interface UserDto {
     displayName: string,
     requiresReAuth: boolean
-};
+}
